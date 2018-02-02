@@ -1,5 +1,3 @@
-# Detailed Installation Instructions
-
 Windows makes installing a simple app into a series of 'yes I'm sure' steps. Here's each little detail for anyone who's unsure:
 
 Note: If running Windows 10 you might need to enable installing apps from outside the app store...
