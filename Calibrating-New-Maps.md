@@ -3,7 +3,7 @@ Larkator's calibration system has two parts - the first to convert UE coordinate
 This process requires Visual Studio and for you to be running a debug version of the app (press F5 in visual Studio).
 
 ### Add The Map
-Adding a new map to Larkator requires Visual Studio and recompiling the app. A suitable map image should be found and added to the `imgs` folder and named `map_<arkname>.jpg`, where `<arkname>` is the filename that Ark uses when saving the `.ark`. A calibration entry should be added to `calibration.json` - copying an existing one is fine before calibration parameters are known.
+Adding a new map to Larkator requires Visual Studio and recompiling the app. A suitable map image should be found and added to the `imgs` folder and named `map_<arkname>.jpg`, where `<arkname>` is the filename that Ark uses when saving the `.ark`. The file should be a JPEG 1000x1000 @ 96 PPI. A calibration entry should be added to `calibration.json` - copying an existing one is fine before calibration parameters are known.
 
 ### UE->LatLon Calibration
 This process requires storage boxes to be placed in-world, each renamed "Calibration: XX.X, YY.Y" where XX.X and YY.Y are read from a GPS while standing on top of the box. Boxes should be placed on map-visible landmarks and also into a grid pattern across the entire map. A grid of 9 boxes would be the bare minimum needed, with 16 ore more preferred for better correlation.
